@@ -1,0 +1,22 @@
+{
+  "name": "auto-play-type",
+  "version": "1.0.0",
+  "description": "This is Playwright Automation testing using Typescript as programming language",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShaikNagurSharifS/Auto-Play-Type.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ShaikNagurSharifS/Auto-Play-Type/issues"
+  },
+  "homepage": "https://github.com/ShaikNagurSharifS/Auto-Play-Type#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1"
+  }
+}
